@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bernard-huen.github.io/asia-travel-guide/sitemap.xml
