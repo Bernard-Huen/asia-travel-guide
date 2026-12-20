@@ -1,9 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://bernard-huen.github.io/asia-travel-guide/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
-<url><loc>https://bernard-huen.github.io/asia-travel-guide/lucky.html</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
-<url><loc>https://bernard-huen.github.io/asia-travel-guide/japan.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://bernard-huen.github.io/asia-travel-guide/korea.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://bernard-huen.github.io/asia-travel-guide/taiwan.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
-<url><loc>https://bernard-huen.github.io/asia-travel-guide/singapore.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/</loc>
+       <lastmod>2026-12-13T08:46:35+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/index.html</loc>
+       <lastmod>2026-12-13T08:46:34+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/japan.html</loc>
+       <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/korea.html</loc>
+       <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/taiwan.html</loc>
+       <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/singapore.html</loc>
+       <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://bernard-huen.github.io/asia-travel-guide/lucky.html</loc>
+       <lastmod>2026-12-13T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
 </urlset>
